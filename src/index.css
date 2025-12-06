@@ -1,0 +1,40 @@
+.card{
+   border: 1px solid hsl(0, 0%, 81%);
+   border-radius:10px;
+   box-shadow: 5px 5px 5px hsl(0, 0%,0%,0.1); 
+   /*the first value is for the horizontal offset the
+    second value is the vertical offset 
+   the third value is for the blur radius*/
+    padding:20px; /*space inside the border*/
+    margin:10px; /*space outside the border*/
+    text-align:center;
+    max-width:250px;/*to limit the width of the card*/
+    display:inline-block;/*to make the card take only as much width as needed*/ 
+
+
+}
+.card .card-img {
+  /*Common object-fit values:
+
+cover — fills container, crops if needed
+contain — fits entire image, may have empty space
+fill — stretches to fill (may distort)
+scale-down — shows smaller of original or contain*/
+  width: 60%;
+  height: auto;
+  border-radius: 50%; /*makes the image circular if it's square*/
+  object-fit: scale-down; /* or contain, fill, etc. */
+}
+/*img {
+  max-width: 100%;
+  height: auto;
+}*/
+.card .card-title{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color : hsl(0, 0%, 25%);
+}
+.card .card-text{
+  font-family:Arial, Helvetica, sans-serif;
+  color: hsl(0, 0%, 30%);
+}
